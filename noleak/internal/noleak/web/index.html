@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="noleak-token" content="__TOKEN__"><title>noleak</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main>
+<div id="message" role="status" aria-live="polite" hidden></div>
+<section id="review" hidden>
+<p id="progress" class="muted"></p><p id="file-path" class="file-path"></p><p id="secret-name" class="record-name"></p><p id="record-meta" class="muted"></p><pre id="secret" class="secret" tabindex="0"></pre>
+<div id="context-wrap"><pre id="context"></pre></div>
+<p id="blocked" class="error" hidden></p>
+<section class="analysis-section"><p id="analysis-status" class="muted" role="status" aria-live="polite"></p><button id="analyze" hidden>再試行</button><div id="analysis" hidden><p id="verdict" class="muted"></p><section id="memo-preview"><p class="muted">退避するメモ</p><h2 id="memo-title"></h2><p id="memo-date" class="muted"></p><p id="memo-source" class="file-path"></p><p id="explanation"></p><p id="memo-target" class="file-path"></p><details><summary>書き込むMarkdown</summary><pre id="memo-content"></pre></details></section></div></section>
+<div class="actions"><button id="archive" class="primary">退避して削除</button><button id="discard" class="danger">保存せず削除</button><button id="hold">保留</button></div>
+
+</section>
+<section id="empty" hidden><p id="empty-text"></p><button id="review-held" hidden>保留を確認</button></section>
+
+</main>
+
+</body></html>

@@ -1,0 +1,6 @@
+/noleak
+/.noleak/
+/.noleak-*/
+/examples/
+/coverage.out
+*.test

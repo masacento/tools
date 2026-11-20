@@ -1,0 +1,9 @@
+.env
+token.json
+mcp-server
+/mcp-server.zip
+/transcript.json
+/youtubeb/transcript.json
+/youtubeb/example/example
+/youtubeb/example/transcript.json
+*.sync-conflict-*.go

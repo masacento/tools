@@ -1,0 +1,9 @@
+{
+  "output": {
+    "go": {
+      "package": "zaidemo",
+      "directory": "../",
+      "version": "v0"
+    }
+  }
+}

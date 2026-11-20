@@ -1,0 +1,9 @@
+[package]
+name = "pdfr"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui = "0.2.2"
+hayro = { version = "0.6.0", features = ["embed-fonts"] }
+image = { version = "0.25", default-features = false, features = ["png"] }

@@ -1,0 +1,9 @@
+.env
+baml_client/
+_
+blobs/
+node_modules/
+.wrangler/
+/youtubesum
+transcripts/
+/getsupadata

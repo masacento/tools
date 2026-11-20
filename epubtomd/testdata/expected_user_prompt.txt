@@ -1,0 +1,19 @@
+Classify the following chapters and return the result as JSON.
+
+[
+  {
+    "index": 0,
+    "title": "Cover",
+    "head": ""
+  },
+  {
+    "index": 1,
+    "title": "Introduction",
+    "head": "This is the introduction."
+  },
+  {
+    "index": 2,
+    "title": "Chapter 1: The Beginning",
+    "head": "It was a dark and stormy night."
+  }
+]

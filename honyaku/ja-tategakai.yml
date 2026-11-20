@@ -1,0 +1,43 @@
+# 翻訳プロファイルのサンプル。
+# 使い方: honyaku translate book.epub -o out.epub -profile profile.example.yml
+# (または環境変数 HONYAKU_PROFILE=profile.example.yml)
+# 書いてある項目だけがデフォルトを上書きされる。不要な項目は削ってよい。
+
+name: novel-en-ja
+description: "英語小説向け: ですます調・縦書き"
+
+source_lang: en
+target_lang: ja
+
+style:
+  preset: nonfiction              # nonfiction (既定) | novel | technical
+  tone: である調           # である調 (既定) | ですます調
+  rules:                     # システムプロンプトに追加するスタイル規則
+    - "会話文は日本の小説の慣習に従い鉤括弧「」で括る"
+  # system_prompt_extra: |    # 自由文をさらに追加したいとき
+  #   この作品は19世紀の短編小説です。
+
+
+chunk:
+  target_chars: 2000          # チャンクの目標文字数 (既定 2000)
+  max_chars: 3200             # チャンクの上限文字数 (既定 3200)
+
+llm:
+  # base_url: https://api.moonshot.ai/v1   # env (HONYAKU_BASE_URL) より優先
+  # model: kimi-k2-0905-preview            # env (HONYAKU_MODEL) より優先
+  # temperature: 0.3
+  # max_output_tokens: 8192
+
+retry:
+  max_attempts: 3             # lint ループのリトライ上限 (既定 3)
+
+lint:
+  disabled_rules: []          # 例: [length_ratio] でそのルールを無効化
+
+input:
+  # skip_file_regex: "^(ix|colophon|cover|toc)"   # 既定のスキップ正規表現を上書き
+
+output:                       # pack 時に EPUB へ適用される
+  writing_mode: vertical-rl   # horizontal-tb (既定) | vertical-rl (縦書き)
+  direction: rtl              # 縦書きなら右開き (rtl) を推奨
+  font: '"Noto Serif JP", serif'
